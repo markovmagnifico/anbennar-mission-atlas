@@ -1,0 +1,1 @@
+{"k":"newshire_blanks_5","slot":5,"generic":false,"ai":true,"shield":true,"file":"missions/Newshire_Missions.txt","layer":"Anbennar-PublicFork","pot":[{"s":["Is ",{"tag":"B50"}],"raw":[4,13],"k":"tag"}],"potraw":"\r\n\t\ttag = B50\r\n\t","missions":[],"modifiers":{},"events":{},"scripted":{}}

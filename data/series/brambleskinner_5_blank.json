@@ -1,0 +1,1 @@
+{"k":"brambleskinner_5_blank","slot":5,"generic":false,"ai":true,"shield":true,"file":"missions/Brambleskinner_Missions.txt","layer":"Anbennar-PublicFork","pot":[{"s":["Is ",{"tag":"I35"}],"raw":[1,10],"k":"tag"}],"potraw":" tag = I35 ","missions":[],"modifiers":{},"events":{},"scripted":{}}

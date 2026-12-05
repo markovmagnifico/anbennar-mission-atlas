@@ -1,0 +1,1 @@
+{"k":"skurkokli_dummy_four","slot":4,"generic":false,"ai":true,"shield":true,"file":"missions/Skurkokli_Missions.txt","layer":"Anbennar-PublicFork","pot":[{"s":["Is ",{"tag":"J47"}],"raw":[4,13],"k":"tag"}],"potraw":"\n\t\t\ttag = J47\n\t","missions":[],"modifiers":{},"events":{},"scripted":{}}

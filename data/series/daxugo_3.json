@@ -1,0 +1,1 @@
+{"k":"daxugo_3","slot":3,"generic":false,"ai":true,"shield":true,"file":"missions/Daxugo_Missions.txt","layer":"Anbennar-PublicFork","pot":[{"s":["Is ",{"tag":"Y98"}],"raw":[1,10],"k":"tag"}],"potraw":" tag = Y98 ","missions":[],"modifiers":{},"events":{},"scripted":{}}

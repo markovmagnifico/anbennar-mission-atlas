@@ -1,0 +1,1 @@
+{"k":"Flying_Hound_5_fake","slot":5,"generic":false,"ai":true,"shield":true,"file":"missions/Flying_Hound_Missions.txt","layer":"Anbennar-PublicFork","pot":[{"s":["Is ",{"tag":"B43"}],"raw":[1,10],"k":"tag"}],"potraw":" tag = B43 ","missions":[],"modifiers":{},"events":{},"scripted":{}}

@@ -1,0 +1,1 @@
+{"k":"BR_2","slot":2,"generic":false,"ai":true,"shield":false,"file":"missions/Blue_Reachmen_Missions.txt","layer":"Anbennar-PublicFork","pot":[{"s":[{"scripted":"BR_blue_reachmen_tag_at_start","n":"BR blue reachmen tag at start"}],"raw":[9,44],"k":"scripted"}],"potraw":"\n        BR_blue_reachmen_tag_at_start = yes\n    ","missions":[],"modifiers":{},"events":{},"scripted":{}}

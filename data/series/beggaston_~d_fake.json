@@ -1,0 +1,1 @@
+{"k":"beggaston_D_fake","slot":4,"generic":false,"ai":true,"shield":true,"file":"missions/Beggaston_Missions.txt","layer":"Anbennar-PublicFork","pot":[{"s":["Is ",{"tag":"H44"}],"raw":[1,10],"k":"tag"}],"potraw":" tag = H44 ","missions":[],"modifiers":{},"events":{},"scripted":{}}

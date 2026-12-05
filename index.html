@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mission Atlas</title>
+<meta name="description" content="Plan your next Anbennar campaign: every mission tree, searchable, with requirements, rewards, events and magic.">
+<meta name="theme-color" content="#2a2119">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mission Atlas · Anbennar">
+<meta property="og:description" content="Plan your next Anbennar campaign: every mission tree, searchable, with requirements, rewards, events and magic.">
+<meta property="og:url" content="https://markovmagnifico.github.io/anbennar-mission-atlas/">
+<meta property="og:image" content="https://markovmagnifico.github.io/anbennar-mission-atlas/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body>
+<header id="top">
+  <div class="brand" title="Mission Atlas"><span class="sigil">✦</span><span class="word"> Mission Atlas</span> <span id="game-name"></span></div>
+  <div id="modes" role="group" aria-label="Map mode">
+    <div class="seg">
+      <button data-mode="trees" aria-pressed="true">Missions</button>
+      <button data-mode="heat" aria-pressed="false" data-desc="How many countries' own missions want each province, to own it or to claim it.">Ambitions</button>
+      <button data-mode="releases" aria-pressed="false">Releases</button>
+      <button data-mode="size" aria-pressed="false">Tree size</button>
+    </div>
+    <div class="seg">
+      <button data-mode="political" aria-pressed="false">Political</button>
+      <button data-mode="religion" aria-pressed="false">Religious</button>
+      <button data-mode="culture" aria-pressed="false">Culture</button>
+      <button data-mode="regions" aria-pressed="false">Regions</button>
+      <button data-mode="goods" aria-pressed="false">Trade goods</button>
+      <button data-mode="dev" aria-pressed="false">Development</button>
+      <button data-mode="blank" aria-pressed="false">Blank</button>
+    </div>
+  </div>
+  <button id="keys-btn" class="btn icon" title="About this atlas, and the keyboard (?)" aria-label="About">?</button>
+</header>
+
+<main id="main">
+  <aside id="side">
+    <div class="side-search">
+      <div class="search-row">
+        <input id="search" class="input" type="search" placeholder="Search countries and missions  ( / )" autocomplete="off" spellcheck="false">
+        <button id="filter-btn" class="btn" aria-expanded="false" aria-controls="filters" title="Narrow the list, the search and the Missions map by kind of country, culture and release">Filter</button>
+      </div>
+      <div id="filters" hidden>
+        <div id="f-kinds" class="chips" role="group" aria-label="Kind of country"></div>
+        <div id="f-sels" class="fsel"></div>
+      </div>
+    </div>
+    <div id="narrow-note">The map needs a wider screen. Open a country for its tree.</div>
+    <div id="search-results" hidden></div>
+    <div id="browse"></div>
+  </aside>
+  <div class="split v" id="split-side" title="Drag to resize"></div>
+
+  <section id="map-wrap">
+    <canvas id="map"></canvas>
+    <button id="side-tab" aria-controls="side"></button>
+    <div id="map-tip" hidden></div>
+    <div id="provcard" hidden></div>
+    <div id="loading">Unrolling the map…</div>
+    <div id="footprint"></div>
+    <div id="legend" hidden></div>
+    <div class="map-controls">
+      <button id="zoom-in" class="btn icon float" title="Zoom in" aria-label="Zoom in">+</button>
+      <button id="zoom-out" class="btn icon float" title="Zoom out" aria-label="Zoom out">−</button>
+      <button id="zoom-fit" class="btn icon float" title="Fit the map" aria-label="Fit the map">⤢</button>
+    </div>
+  </section>
+
+  <div class="split v" id="split-panel" title="Drag to resize" hidden></div>
+  <section id="panel" hidden>
+    <div id="panel-head">
+      <img id="flag" alt="" title="Centre the map on this country">
+      <div class="titles">
+        <h1 id="country-name"></h1>
+        <div id="country-sub"></div>
+        <div id="country-origin"></div>
+      </div>
+      <button id="panel-close" class="xbtn" title="Close (Esc)" aria-label="Close">✕</button>
+    </div>
+    <div id="panel-tabs" class="tabs" role="tablist">
+      <button role="tab" data-tab="tree" aria-selected="true">Missions</button>
+      <button role="tab" data-tab="origins" aria-selected="false">Paths</button>
+      <button role="tab" data-tab="magic" aria-selected="false">Magic</button>
+      <button role="tab" data-tab="disasters" aria-selected="false">Disasters</button>
+      <button role="tab" data-tab="relations" aria-selected="false">Relations</button>
+    </div>
+    <div id="tab-tree" class="tab" role="tabpanel">
+      <div id="tree-bar" class="debug-only">
+        <label title="Series this country might get (gated by things the files can't settle)"><input type="checkbox" id="show-maybe"> maybe</label>
+        <label title="Generic series (shown anyway when a country has no tree of its own)"><input type="checkbox" id="show-generic"> generic</label>
+      </div>
+      <div id="series-tabs" class="debug-only"></div>
+      <div class="tab" style="flex:1">
+        <div id="phases" hidden></div>
+        <div id="tree-scroll">
+          <div id="tree">
+            <div id="tree-arrows"></div>
+            <div id="tree-cells"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="tab-origins" class="tab parch" role="tabpanel" hidden>
+      <div id="country-info"></div>
+    </div>
+    <div id="tab-magic" class="tab parch" role="tabpanel" hidden>
+      <div id="magic-info"></div>
+    </div>
+    <div id="tab-disasters" class="tab parch" role="tabpanel" hidden>
+      <div id="disasters-info"></div>
+    </div>
+    <div id="tab-relations" class="tab parch" role="tabpanel" hidden>
+      <div id="relations-info"></div>
+    </div>
+  </section>
+</main>
+
+<div id="windows"></div>
+<div id="tooltip" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

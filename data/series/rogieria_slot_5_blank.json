@@ -1,0 +1,1 @@
+{"k":"rogieria_slot_5_blank","slot":5,"generic":false,"ai":true,"shield":true,"file":"missions/Rogieria_Missions.txt","layer":"Anbennar-PublicFork","pot":[{"s":["Is ",{"tag":"B37"}],"raw":[1,10],"k":"tag"}],"potraw":" tag = B37 ","missions":[],"modifiers":{},"events":{},"scripted":{}}

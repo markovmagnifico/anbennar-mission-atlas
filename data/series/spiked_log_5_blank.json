@@ -1,0 +1,1 @@
+{"k":"spiked_log_5_blank","slot":5,"generic":false,"ai":true,"shield":true,"file":"missions/Spiked_Log_Missions.txt","layer":"Anbennar-PublicFork","pot":[{"s":["Is ",{"tag":"I36"}],"raw":[1,10],"k":"tag"}],"potraw":" tag = I36 ","missions":[],"modifiers":{},"events":{},"scripted":{}}
