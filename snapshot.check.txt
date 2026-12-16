@@ -1,0 +1,89 @@
+# Anbennar-PublicFork: atlas check (missionatlas check)
+
+Findings are things to fix or explain; known gaps are tracked, not fixed. Both are committed, so a change shows here.
+
+## Findings
+
+(none)
+
+## Known gaps
+
+### linked event with no page, shown as text (the mod doesn't define it) (3)
+
+- diggy.51
+- verkaldromak.151
+- verkaldromak.153
+
+### mission range from 0 (formed from a country without a tree: shown as the most) (15)
+
+- B98 The Reach: [0, 48]
+- F51 Jadd Empire: [0, 120]
+- H22 Kheiós: [0, 17]
+- H27 Ynnic Empire: [0, 39]
+- I24 Aul-Dwarov: [0, 89]
+- R73 Nadimraj: [0, 45]
+- U27 Theínós: [0, 26]
+- U69 Sarda: [0, 39]
+- U70 Dolindha: [0, 38]
+- V19 Yanszin: [0, 44]
+- V23 Luzhong: [0, 53]
+- Z01 Empire of Anbennar: [0, 17]
+- Z34 Black Castanor: [0, 41]
+- Z66 Dahui: [0, 63]
+- Z67 Lianzhou: [0, 30]
+
+### route no country at the start can take (26)
+
+- B63 Grudgeknights: mission Heirs of the Berserkers
+- B64 Passionates: mission City on a Hill
+- B65 Devotees: mission Toxic Love
+- F47 Verkal Gulan: decision Resurrect Verkal Gulan
+- H76 Arg-Ôrdstun: decision Resurrect Arg-Ôrdstun
+- H77 Ovdal Lodhum: decision Resurrect Ovdal Lodhum
+- H78 Seghdihr: decision Resurrect Seghdihr
+- H79 Ovdal Kanzad: decision Resurrect Ovdal Kanzad
+- I02 Krakdhûmvror: decision Refound Krakdhûmvror
+- J49 Qorondulyuz: decision Return to our Ancestral Homeland
+- J50 Sunijalla: decision Return to our Ancestral Homeland
+- J51 Ponjögde: decision Return to our Ancestral Homeland
+- J52 Ikögshaantus: decision Return to our Ancestral Homeland
+- J53 Zabutodask: decision Return to our Ancestral Homeland
+- J99 Validaunéa: decision Proclaim a New Age for Taychend
+- S78 Maakhibkhii: event Adeen Demand Autonomy in Bada Bilad
+- S89 Yehatirha: decision Plant Zurel's Garden
+- U39 Orenvalyam: decision Eclipse the Old Order
+- U53 Obaitháil: decision Ignite the Fires of Hope
+- U61 Turtleback Isle: decision Form Turtlebacker Nation
+- U62 Malatel: decision Malatel
+- U65 Devand: decision Towards a New Aelantir
+- U71 Rzenta: decision Seize the Restoration of Rzenta
+- U73 Ravenous Isle: decision Defy our Lords and Nature
+- V30 Bawa Simpat: decision Kneel to the Lady of Stone
+- Y00 Sunrise Empire: decision Mantle of the Phoenix
+
+### tree only a maybe (opens in play for many countries) (5)
+
+- LAKE_1_2 (missions/LakeFederation_Missions.txt, 1475)
+- LAKE_2_2 (missions/LakeFederation_Missions.txt, 1475)
+- LAKE_3_2 (missions/LakeFederation_Missions.txt, 1475)
+- LAKE_4_2 (missions/LakeFederation_Missions.txt, 1475)
+- LAKE_5_2 (missions/LakeFederation_Missions.txt, 1475)
+
+### tree switched off in the mod (always = no) (15)
+
+- Z54_1_1 (missions/Karakhanbar_Missions.txt)
+- Z54_1_branching (missions/Karakhanbar_Missions.txt)
+- Z54_1_hardliner (missions/Karakhanbar_Missions.txt)
+- Z54_1_moderate (missions/Karakhanbar_Missions.txt)
+- Z54_2_1 (missions/Karakhanbar_Missions.txt)
+- Z54_2_branching (missions/Karakhanbar_Missions.txt)
+- Z54_2_endgame (missions/Karakhanbar_Missions.txt)
+- Z54_2_hardliner (missions/Karakhanbar_Missions.txt)
+- Z54_2_moderate (missions/Karakhanbar_Missions.txt)
+- Z54_3_1 (missions/Karakhanbar_Missions.txt)
+- Z54_3_endgame (missions/Karakhanbar_Missions.txt)
+- Z54_4_1 (missions/Karakhanbar_Missions.txt)
+- Z54_4_endgame (missions/Karakhanbar_Missions.txt)
+- Z54_5_1 (missions/Karakhanbar_Missions.txt)
+- pirate_2 (missions/Pirate_Missions.txt)
+

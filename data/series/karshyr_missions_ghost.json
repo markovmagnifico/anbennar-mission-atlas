@@ -1,0 +1,1 @@
+{"k":"karshyr_missions_ghost","slot":4,"generic":false,"ai":true,"shield":true,"file":"missions/Karshyr_Missions.txt","layer":"Anbennar-PublicFork","pot":[{"s":["Is ",{"tag":"S15"}],"raw":[1,10],"k":"tag"}],"potraw":" tag = S15 ","missions":[],"modifiers":{},"events":{},"scripted":{}}

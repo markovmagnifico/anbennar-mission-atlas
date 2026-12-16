@@ -1,0 +1,1 @@
+{"k":"Giberd_fake","slot":5,"generic":false,"ai":true,"shield":true,"file":"missions/Giberd_Missions.txt","layer":"Anbennar-PublicFork","pot":[{"s":["Is ",{"tag":"A81"}],"raw":[3,12],"k":"tag"}],"potraw":"\n\t\ttag = A81\n\t","missions":[],"modifiers":{},"events":{},"scripted":{}}

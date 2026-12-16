@@ -1,0 +1,1 @@
+{"k":"kaino_mausarjirad_missions_1","slot":1,"generic":false,"ai":true,"shield":true,"file":"missions/Kaino_Missions.txt","layer":"Anbennar-PublicFork","pot":[{"s":[{"scripted":"is_or_was_tag","n":"Is or was"}," ",{"tag":"L18"}],"raw":[1,30],"k":"scripted"}],"potraw":" is_or_was_tag = { tag = L18 } ","missions":[],"modifiers":{},"events":{},"scripted":{}}

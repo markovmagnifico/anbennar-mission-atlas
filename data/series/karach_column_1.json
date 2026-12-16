@@ -1,0 +1,1 @@
+{"k":"karach_column_1","slot":1,"generic":false,"ai":true,"shield":true,"file":"missions/Karach_Missions.txt","layer":"Anbennar-PublicFork","pot":[{"s":["Is ",{"tag":"L77"}],"raw":[1,10],"k":"tag"}],"potraw":" tag = L77 ","missions":[],"modifiers":{},"events":{},"scripted":{}}

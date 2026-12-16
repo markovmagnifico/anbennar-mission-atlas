@@ -1,0 +1,1 @@
+{"k":"railskulker_column_1","slot":1,"generic":false,"ai":true,"shield":true,"file":"missions/Railskulker_Missions.txt","layer":"Anbennar-PublicFork","pot":[{"s":["Is ",{"tag":"H75"}],"raw":[4,13],"k":"tag"}],"potraw":"\r\n\t\ttag = H75\r\n\t","missions":[],"modifiers":{},"events":{},"scripted":{}}
